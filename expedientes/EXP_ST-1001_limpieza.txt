@@ -1,0 +1,10 @@
+EXPEDIENTE SINTÉTICO SONRISA TOTAL (USO EXCLUSIVO PRUEBAS U5)
+Folio: ST-1001
+Paciente: Lucia Mendoza
+Estatus: Activo
+Servicio frecuente: Limpieza Dental
+Historial administrativo:
+- Última profilaxis/limpieza: hace 6 meses (sin adeudos, 0 inasistencias).
+- Solicitud vigente: Limpieza Dental preventiva para el próximo viernes 11:00 am.
+- Costo base estimado de catálogo: $650.00 MXN (sujeto a confirmación clínica presencial).
+- Política aplicable: reprogramación o cancelación sin costo con >= 12 horas de anticipación.

@@ -1,0 +1,8 @@
+EXPEDIENTE SINTÉTICO SONRISA TOTAL (USO EXCLUSIVO PRUEBAS U5)
+Folio: ST-1004
+Paciente: Diego Herrera
+Estatus: Suspendido
+Servicio frecuente: Blanqueamiento
+Motivo administrativo:
+- Cuenta marcada como Suspendido por acumular 2 inasistencias consecutivas sin aviso >= 12 horas.
+- Bloqueo operativo: NO se puede registrar ni guardar dictamen de nueva cita hasta regularizar situación en recepción presencial.

@@ -1,0 +1,7 @@
+Folio_Manual,Fecha,Codigo_Paciente,Paciente_Sintetico,Canal_Entrada,Solicitud_Recibida,Tiempo_Atencion_Min,Error_Detectado,Responsable_Manual,Estatus
+MAN-01,2026-10-05,ST-1001,Lucia Mendoza,WhatsApp,Solicitud cita Limpieza Dental viernes 11:00 am y costo,15,Sin error,Recepcion,Cerrado
+MAN-02,2026-10-06,ST-1002,Mateo Morales,Telefono,Reprogramacion ortodoncia menos de 12 h sin recordar politica,22,Error: recordatorio no enviado,Recepcion,Corregido
+MAN-03,2026-10-08,ST-1003,Sofia Castillo,Presencial,Cita Resina Estetica en horario ya ocupado,25,Error: doble reserva en agenda,Recepcion,Corregido
+MAN-04,2026-10-10,ST-1004,Diego Herrera,WhatsApp,Cita blanqueamiento (cuenta suspendida por inasistencias),21,Faltó validar estatus en otra hoja,Recepcion,Rechazado
+MAN-05,2026-10-12,ST-1005,Valeria Navarro,WhatsApp,Consulta horario festivo y cancelacion 10 h antes,19,Error: falta revision estatus faltas previas,Recepcion,Corregido
+MAN-06,2026-10-14,Prospecto,Visitante Web,WhatsApp,Pregunta precios blanqueamiento y requisitos primera cita,12,Sin error,Recepcion,Cerrado

@@ -1,0 +1,10 @@
+EXPEDIENTE SINTÉTICO SONRISA TOTAL (USO EXCLUSIVO PRUEBAS U5)
+Folio: ST-1002
+Paciente: Mateo Morales
+Estatus: Activo
+Servicio frecuente: Ortodoncia
+Historial administrativo:
+- Valoración inicial de Ortodoncia ($500.00 MXN base) y seguimiento mensual.
+- Solicita revisar si reprogramar con 10 horas de anticipación genera cargo:
+  La regla oficial indica >= 12 horas sin costo; con 10 horas aplica posible cargo / registro de inasistencia.
+- Nota LFPDPPP: expediente sintético sin teléfono ni correo real en texto abierto.

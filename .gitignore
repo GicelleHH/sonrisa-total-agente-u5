@@ -1,0 +1,28 @@
+# Entornos virtuales y secretos (PROHIBIDO subir .env o .venv)
+.venv/
+venv/
+.env
+.env.*
+!env_example.txt
+
+# Modelos descargados/convertidos y caché de OpenVINO (se bajan con README.md)
+modelos/
+ovms/
+*.bin
+*.safetensors
+*.onnx
+.cache/
+
+# Salidas generadas, bitácoras con eventos locales y paquetes ZIP temporales
+salidas/*
+!salidas/.gitkeep
+evidencias/*.jsonl
+evidencias/*.log
+dist/
+
+# Cache Python y temporales de SO
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.vs/

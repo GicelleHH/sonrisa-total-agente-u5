@@ -1,0 +1,48 @@
+# =====================================================================
+#  Política de Sonrisa Total Local Soberano (Unidad 5 · Tema 5.3 / 5.4)
+#  - fijas: frontera de seguridad; cualquier cambio exige firma SHA-256
+#           mediante: python -m agente.politica --firmar "Gicelle Hernández Hernández"
+#  - ajustables: adaptan modelo/tiempo/herramientas dentro de rango seguro
+#  - duenos: responsable asignado por cada categoría de activos
+# =====================================================================
+version: "1.0"
+responsable: "Gicelle Hernández Hernández"
+
+fijas:
+  carpeta_lectura: expedientes
+  carpeta_escritura: salidas
+  inferencia_local: true
+  red_por_defecto: negar
+  herramientas_prohibidas:
+    - recetar_medicamento
+    - enviar_whatsapp_externo
+    - borrar_archivo
+    - ejecutar_comando
+  requiere_aprobacion:
+    - guardar_dictamen_cita
+  registrar_conversacion: false
+  telemetria: desactivada
+
+ajustables:
+  motor: genai
+  modelo: qwen3-1.7b-int4
+  dispositivo: CPU
+  tiempo_espera_s: 120
+  max_pasos: 4
+  herramientas_habilitadas:
+    - listar_expedientes
+    - validar_paciente
+    - consultar_info_clinica
+    - calcular_cotizacion_y_politica
+    - leer_expediente
+    - buscar_clinica
+    - guardar_dictamen_cita
+    - consultar_festivos_mx
+  destinos_red_permitidos: []
+
+duenos:
+  modelo: "Gicelle Hernández Hernández (Arquitecta IA Local)"
+  datos: "Recepción y Administración Clínica Sonrisa Total"
+  capacidad: "Gicelle Hernández Hernández (Arquitecta IA Local)"
+  infraestructura: "Estación Local Windows 11 (AMD Ryzen 5 7600 · 16 GB RAM)"
+  gobernanza: "Gicelle Hernández Hernández (Responsable de Soberanía)"

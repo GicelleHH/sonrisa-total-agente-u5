@@ -1,0 +1,1 @@
+Atención clínica administrativa de Sonrisa Total: cotiza tratamientos (limpieza dental, resina estética, blanqueamiento, ortodoncia, endodoncia, valoración), horarios, precios, regla de cancelación 12 horas y estatus Activo/Suspendido de pacientes ST-XXXX.
